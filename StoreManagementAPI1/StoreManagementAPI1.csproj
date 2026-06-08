@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.4" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="StoreManagementAppService">
+      <HintPath>..\..\StoreManagement\StoreManagement\bin\Debug\net10.0\StoreManagementAppService.dll</HintPath>
+    </Reference>
+    <Reference Include="StoreManagementDataService">
+      <HintPath>..\..\StoreManagement\StoreManagement\bin\Debug\net10.0\StoreManagementDataService.dll</HintPath>
+    </Reference>
+    <Reference Include="StoreManagementModels">
+      <HintPath>..\..\StoreManagement\StoreManagement\bin\Debug\net10.0\StoreManagementModels.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
